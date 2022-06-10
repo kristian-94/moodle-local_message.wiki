@@ -4,7 +4,7 @@ Hosting Moodle Commands
 ```
 sudo service --status-all
 sudo cat /home/bitnami/bitnami_credentials
-mysql -u root -penLPFSP1GdgJ
+mysql -u root -p<password>
 
 cd /opt
 sudo git clone git://git.moodle.org/moodle.git
